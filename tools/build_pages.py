@@ -8,7 +8,6 @@
   drinks/<id>/index.html           … 「ビールに合うつまみ」などお酒ごとの一覧
   drinks/<id>/<条件>/index.html    … 「ハイボールに合う、火を使わないつまみ」などお酒×作り方の一覧（4品以上あるものだけ）
   ingredients/<slug>/index.html    … 「キャベツのつまみ」など食材ごとの一覧（4品以上あるものだけ）
-  week/index.html                  … 今週のリールで紹介するつまみ（data/reels_week.json から。Instagramのプロフィールのリンク先）
   sitemap.xml, robots.txt
 
 お酒×作り方と食材のページは2026-10-10に追加した（検索から来る人を増やすため。Shiryu承認）。
@@ -62,7 +61,7 @@ TODAY = datetime.date.today().isoformat()
 has_photo = lambda r: (ROOT / 'images' / f"{r['id']}.jpg").exists()
 # 写真が無い品は、どこにも出さない（2026-10-12 Shiryu「写真が無い品は出さない」）。
 # recipes.js には全品を持ったまま、ここで写真のある品（images/<id>.jpg がある品）だけを「公開する品」にする。
-# 検索用ページ・一覧の件数・サイトマップ・week/ はこの RECIPES だけで作り、アプリには HOME.published として渡す。
+# 検索用ページ・一覧の件数・サイトマップはこの RECIPES だけで作り、アプリには HOME.published として渡す。
 # 写真を images/<id>.jpg に足してこのスクリプトを実行すれば、その品は自動で出る。
 ALL_RECIPES = RECIPES
 RECIPES = [r for r in ALL_RECIPES if has_photo(r)]
@@ -136,8 +135,6 @@ DRINK_CONDS = [(d, c) for d in DRINKS for c in CONDS if len(drink_cond_items(d, 
 INGS = [{'slug': s, 'name': n, 'items': ingredient_items(p)} for s, n, p in INGREDIENTS]
 INGS = [g for g in INGS if len(g['items']) >= MIN_ING_ITEMS]
 
-WEEK = ROOT / 'data' / 'reels_week.json'
-WEEK_DATA = json.loads(WEEK.read_text()) if WEEK.exists() else None
 # お知らせ（2026-10-10）。新しい順に並べて出す
 NEWS = sorted(json.loads((ROOT / 'data' / 'news.json').read_text()), key=lambda n: n['date'], reverse=True)
 
@@ -319,10 +316,8 @@ def chips(title, links):
 
 
 def footer(up, here=''):
-    """どのページも同じ形で終える：今週のリール・お酒・作り方・食材。here は今いるページのパス（自分へのリンクは出さない）"""
+    """どのページも同じ形で終える：お酒・作り方・食材。here は今いるページのパス（自分へのリンクは出さない）"""
     out = []
-    if WEEK_DATA and here != 'week/':
-        out.append(week_card(up))
     out.append(chips('お酒からさがす', [f'<a href="{up}drinks/{d["id"]}/">{e(d["name"])}</a>' for d in DRINKS if here != f"drinks/{d['id']}/"]))
     out.append(chips('作り方からさがす', [f'<a href="{up}conditions/{c["slug"]}/">{e(c["name"])}</a>' for c in CONDS if here != f"conditions/{c['slug']}/"]))
     out.append(chips('食材からさがす', [f'<a href="{up}ingredients/{g["slug"]}/">{e(g["name"])}</a>' for g in INGS if here != f"ingredients/{g['slug']}/"]))
@@ -452,12 +447,6 @@ def news_page():
     return page(path='news/', title=title, desc=desc, image=f'{BASE}og-image.jpg', body=body, jsonld=jsonld, up='../')
 
 
-def week_card(up):
-    n = sum(len(it['ids']) for it in WEEK_DATA['items'])
-    return (f'''<p class="ft-h">Instagramのリールから</p><a class="ft-week" href="{up}week/"><div><b>今週のリールのつまみ</b>'''
-            f'''<span>{jp_date(WEEK_DATA['start'], False)}〜{jp_date(WEEK_DATA['end'], False)}に紹介する{n}品</span></div></a>''')
-
-
 def cards(title, groups, used, kind=None, up='', eager=0):
     """ホームの写真つきの横に流れるカード。写真は、その仲間で recipes.js の先に載っている写真のある品
     （ホームの中でなるべく写真が重ならないようにする。used に使った品を入れていく）。写真のある品が無い仲間は出さない（黄色の地は使わない）"""
@@ -489,8 +478,6 @@ def write_app_home():
     presets.update({f"i-{g['slug']}": {'label': f"{g['name']}のつまみ", 'ids': [r['id'] for r in g['items']]} for g in INGS})
     home = {'presets': presets, 'published': [r['id'] for r in RECIPES]}
     out = []
-    if WEEK_DATA:
-        out.append(week_card(''))
     used = set()
     out.append(cards('お酒からさがす', [(d['id'], f"#{d['id']}", d['name'], [r for r in RECIPES if d['id'] in r['drinks']]) for d in DRINKS], used, 'drinks', eager=3))
     out.append(cards('作り方からさがす', [(c['slug'], f"#c-{c['slug']}", c['name'], [r for r in RECIPES if c['test'](r)]) for c in CONDS], used))
@@ -518,46 +505,6 @@ WEEKDAY = '月火水木金土日'
 def jp_date(iso, wd=True):
     dt = datetime.date.fromisoformat(iso)
     return f'{dt.month}月{dt.day}日' + (f'（{WEEKDAY[dt.weekday()]}）' if wd else '')
-
-
-def week_page(w):
-    """今週のリールで紹介するつまみ。Instagramのプロフィールのリンクから来た人が、見たリールの品をすぐ開けるようにする"""
-    byid = {r['id']: r for r in RECIPES}
-    title = '今週のリールのつまみ｜サケノツマミ'
-    period = f"{jp_date(w['start'])}〜{jp_date(w['end'])}"
-    names = [byid[i]['name'] for it in w['items'] for i in it['ids'] if i in byid]
-    desc = f"Instagramのリールで紹介するつまみのレシピ（{period}）。{'・'.join(names[:3])}など{len(names)}品。材料と作り方はここから。"
-    sections = []
-    for it in w['items']:
-        rs = [byid[i] for i in it['ids'] if i in byid]
-        if not rs:
-            continue
-        sections.append(f'''<section class="reel" data-date="{it['date']}">
-<p class="day">{jp_date(it['date'])}<em hidden></em></p>
-<h2>{e(it['title'])}</h2>
-<ul class="list">{''.join(card(r, '../', drinks=True) for r in rs)}</ul>
-</section>''')
-    body = f'''<p class="crumb"><a href="../">サケノツマミ</a> ／ 今週のリールのつまみ</p>
-<h1>今週のリールのつまみ</h1>
-<p class="lead">{period}にInstagramのリールで紹介するつまみです。品名を押すと、材料と作り方が見られます。</p>
-<a class="cta top" href="../">アプリでほかのつまみを探す</a>
-{''.join(sections)}
-<a class="cta" href="../">アプリでほかのつまみを探す</a>
-{footer('../', 'week/')}
-<script>
-// 今日のリールに印を付け、まだ出ていない日の品は薄くする（日本時間で判定）
-(function(){{
-  var t = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
-  document.querySelectorAll('.reel').forEach(function(s){{
-    var d = s.getAttribute('data-date'), em = s.querySelector('em');
-    if(d === t){{ em.textContent = '今日'; em.hidden = false; }}
-    else if(d > t){{ em.textContent = 'これから'; em.hidden = false; s.classList.add('later'); }}
-  }});
-}})();
-</script>'''
-    allr = [byid[i] for it in w['items'] for i in it['ids'] if i in byid]
-    jsonld = item_list(title, allr)
-    return page(path='week/', title=title, desc=desc, image=list_image(allr), body=body, jsonld=jsonld, up='../')
 
 
 # sitemap.xml の lastmod は「このページの中身が最後に変わった日」にする（実行した日ではない）。
@@ -604,9 +551,6 @@ for g in INGS:
     write(f"ingredients/{g['slug']}/index.html", ingredient_page(g))
 for c in CONDS:
     write(f"conditions/{c['slug']}/index.html", cond_page(c))
-week = WEEK_DATA
-if week:
-    write('week/index.html', week_page(week))
 write('news/index.html', news_page())
 write_app_home()
 
@@ -617,7 +561,6 @@ url_rels = ([(BASE, 'index.html')] + [(f"{BASE}drinks/{d['id']}/", f"drinks/{d['
         + [(f"{BASE}conditions/{c['slug']}/", f"conditions/{c['slug']}/index.html") for c in CONDS]
         + [(f"{BASE}ingredients/{g['slug']}/", f"ingredients/{g['slug']}/index.html") for g in INGS]
         + [(f'{BASE}news/', 'news/index.html')]
-        + ([(f'{BASE}week/', 'week/index.html')] if week else [])
         + [(f"{BASE}recipes/{r['id']}/", f"recipes/{r['id']}/index.html") for r in RECIPES])
 urls = [u for u, _ in url_rels]
 write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -625,4 +568,4 @@ write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
 write('robots.txt', f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')
 # 次回の実行で「中身が変わったかどうか」を比べられるように、書き出した各ページのハッシュと日付を残す
 LASTMOD_PATH.write_text(json.dumps(_new_lastmod, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8')
-print(f'recipes: {len(RECIPES)}（写真待ち {len(ALL_RECIPES) - len(RECIPES)}）, drinks: {len(DRINKS)}, drink×条件: {len(DRINK_CONDS)}, 食材: {len(INGS)}, week: {bool(week)}, sitemap: {len(urls)} URLs')
+print(f'recipes: {len(RECIPES)}（写真待ち {len(ALL_RECIPES) - len(RECIPES)}）, drinks: {len(DRINKS)}, drink×条件: {len(DRINK_CONDS)}, 食材: {len(INGS)}, sitemap: {len(urls)} URLs')
