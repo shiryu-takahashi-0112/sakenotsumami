@@ -1,1042 +1,1038 @@
 {
  "conditions/5min/index.html": {
-  "date": "2026-11-16",
-  "hash": "7144e79935ba8dc6cf5d9b21862a5a3909b1f99d"
+  "date": "2026-12-15",
+  "hash": "32ed8b972a98a11c24b21873f588461a181b481a"
  },
  "conditions/no-fire/index.html": {
-  "date": "2026-11-16",
-  "hash": "45245bf36c7291bbc3dba76c69a01bb780f8b46f"
+  "date": "2026-12-15",
+  "hash": "25b94b436d66aadebd0e185745344e7251982801"
  },
  "conditions/pan/index.html": {
-  "date": "2026-11-16",
-  "hash": "da6f3be4bdf1d7011ffaad002315d87d25caf511"
+  "date": "2026-12-15",
+  "hash": "6d3765caf6887ab4e4e8669b36f8722734243142"
  },
  "conditions/range/index.html": {
-  "date": "2026-11-16",
-  "hash": "1693c76df393eebd95bb21366e9e3fed60b883d8"
+  "date": "2026-12-15",
+  "hash": "92eb0b562781839ec878476708f396c2617db142"
  },
  "drinks/beer/5min/index.html": {
-  "date": "2026-11-16",
-  "hash": "fbb29b99c8e4f4f8bc20a5f313bf3e5ecbab70b0"
+  "date": "2026-12-15",
+  "hash": "daacbf7a56da68a9536197b14c0bc6b1e965b706"
  },
  "drinks/beer/index.html": {
-  "date": "2026-11-16",
-  "hash": "a1de830d9b279dced1dbbb9f8ec12476f94e3e97"
+  "date": "2026-12-15",
+  "hash": "6173890de66be911323482aaa1db8e0da2537d9e"
  },
  "drinks/beer/no-fire/index.html": {
-  "date": "2026-11-16",
-  "hash": "193659b6b3eb23f7a0b8282a6163be871207d86d"
+  "date": "2026-12-15",
+  "hash": "6170e74aedad1de1d0e52de4a6c728cf0dae1ce9"
  },
  "drinks/beer/pan/index.html": {
-  "date": "2026-11-16",
-  "hash": "305a869f93f2b94bb1c10fd8e325f88f63fccc4b"
+  "date": "2026-12-15",
+  "hash": "db31b388ce4af1ede0d8f972024fc931e557c51e"
  },
  "drinks/beer/range/index.html": {
-  "date": "2026-11-16",
-  "hash": "19973afeda191e8326f1d25d872726c44d57a727"
+  "date": "2026-12-15",
+  "hash": "7c2dc5151daaa89cfbf9b96923a41ee3593ba6e0"
  },
  "drinks/highball/5min/index.html": {
-  "date": "2026-11-16",
-  "hash": "cebf9565bc25f710646f87852254915719de03d8"
+  "date": "2026-12-15",
+  "hash": "4bb9b2aaefb2ff2c88b29f88896fd4c06c6f3bd6"
  },
  "drinks/highball/index.html": {
-  "date": "2026-11-16",
-  "hash": "8c56ccdf668282915fa434d71e90f3b8df159df2"
+  "date": "2026-12-15",
+  "hash": "c3a417bf621493272558044ab3001d0466fa8407"
  },
  "drinks/highball/no-fire/index.html": {
-  "date": "2026-11-16",
-  "hash": "995a09d142901e081d4fe2baea23cec91cbec9b9"
+  "date": "2026-12-15",
+  "hash": "74cf24a078b91b4febbb8dc6a499367c8c3d445c"
  },
  "drinks/highball/pan/index.html": {
-  "date": "2026-11-16",
-  "hash": "b2e0c22503c9bb9f6b7bbbb1032150dc6267526d"
+  "date": "2026-12-15",
+  "hash": "49ff1befed1d55a1c8e62154d46c9c751ac7fd9f"
  },
  "drinks/highball/range/index.html": {
-  "date": "2026-11-16",
-  "hash": "d092507654cb78f5b465f74da6b1a2b05e90d5aa"
+  "date": "2026-12-15",
+  "hash": "c9768c76c80e3969291cc73494210d47b8505ec5"
  },
  "drinks/sake/5min/index.html": {
-  "date": "2026-11-16",
-  "hash": "104536e123cc73be454762fe7d0c57632b8c97cd"
+  "date": "2026-12-15",
+  "hash": "07188a1bd1a53b624c4e775fe78c5d83b7f16b0f"
  },
  "drinks/sake/index.html": {
-  "date": "2026-11-16",
-  "hash": "a08676705f7b795314e2bdc0043d73df66fbfbe9"
+  "date": "2026-12-15",
+  "hash": "2bc6348b038a2a7ac6d956bdde87d5ec521d5145"
  },
  "drinks/sake/no-fire/index.html": {
-  "date": "2026-11-16",
-  "hash": "a9aecf99bb71a2093584b996904884d31d5ea681"
+  "date": "2026-12-15",
+  "hash": "e873713368b6903067f273ab636036b8ffa09d1b"
  },
  "drinks/sake/pan/index.html": {
-  "date": "2026-11-16",
-  "hash": "d5767e2cfccfdaca883c5159fabdb8b4e52e01d3"
+  "date": "2026-12-15",
+  "hash": "17c0f2e87a427e081849677d22c2a3413deb76c9"
  },
  "drinks/sake/range/index.html": {
-  "date": "2026-11-16",
-  "hash": "c93f6cb0f9e2982746a455e0322086ebc29cdada"
+  "date": "2026-12-15",
+  "hash": "5d905ed43a723ded4f2b6fec72ea934a025111f4"
  },
  "drinks/shochu/5min/index.html": {
-  "date": "2026-11-16",
-  "hash": "d6d0a58c5ed2570525ee18fd1a22365111893178"
+  "date": "2026-12-15",
+  "hash": "c9f544de3e245016a2d69314e7f50b4a1a607241"
  },
  "drinks/shochu/index.html": {
-  "date": "2026-11-16",
-  "hash": "53183cd443a1dbebab04c6ff76782904fc2c7bcc"
+  "date": "2026-12-15",
+  "hash": "8a0e7a16e8e3749233e1d6def6da6c4d977af966"
  },
  "drinks/shochu/no-fire/index.html": {
-  "date": "2026-11-16",
-  "hash": "fcf1a0cff22aca96e79feed86426839a66f4df39"
+  "date": "2026-12-15",
+  "hash": "821a6da967c58e4dfede24f04e08737970aaa158"
  },
  "drinks/shochu/pan/index.html": {
-  "date": "2026-11-16",
-  "hash": "ab5af15bd50361f06491fc2734b2864cc2ee4fe5"
+  "date": "2026-12-15",
+  "hash": "85a933ab287681b374e4109c49f351dd27297bcc"
  },
  "drinks/shochu/range/index.html": {
-  "date": "2026-11-16",
-  "hash": "1f89d3a0ebd0a860710ead3e6300b80e7aae503c"
+  "date": "2026-12-15",
+  "hash": "db974c3190c7c8e9c9e9a8ce15e75619db6c27be"
  },
  "drinks/sour/5min/index.html": {
-  "date": "2026-11-16",
-  "hash": "86b75bd38f16a4b1f058616870c5e4ad3fa10562"
+  "date": "2026-12-15",
+  "hash": "ce544d331d55e6c1f7869611f7431cdcc6ce7cd8"
  },
  "drinks/sour/index.html": {
-  "date": "2026-11-16",
-  "hash": "690960dddcf82463868d1abb15845af71df05a62"
+  "date": "2026-12-15",
+  "hash": "5d35d24059a052189da03bca65d604122f53b068"
  },
  "drinks/sour/no-fire/index.html": {
-  "date": "2026-11-16",
-  "hash": "bc19c6041c048e600f39f168ff7318237cd0ab77"
+  "date": "2026-12-15",
+  "hash": "feb9e46e33591ce39603ab00fdb095440382f3d9"
  },
  "drinks/sour/pan/index.html": {
-  "date": "2026-11-16",
-  "hash": "5adce04189aa8d9998588adfd3470a560d4f521d"
+  "date": "2026-12-15",
+  "hash": "1b0e8d40410c1261b648042fc9d3c72704052dba"
  },
  "drinks/sour/range/index.html": {
-  "date": "2026-11-16",
-  "hash": "79b7e63106b4ac6ac117f4fc34616476d07164cc"
+  "date": "2026-12-15",
+  "hash": "7481b14f9322e05831e75d237e5c423313836a1c"
  },
  "drinks/wine/5min/index.html": {
-  "date": "2026-11-16",
-  "hash": "2f448f999e6b1e264bd70914bf3d86c5893c9741"
+  "date": "2026-12-15",
+  "hash": "454e884306028038139aeea4729d72bbd82ed8c8"
  },
  "drinks/wine/index.html": {
-  "date": "2026-11-16",
-  "hash": "e925e3b1f680060ed3ab7f0fe5e78d279384a994"
+  "date": "2026-12-15",
+  "hash": "97c37266526ee1b418d376ba125cf4bb4713d560"
  },
  "drinks/wine/no-fire/index.html": {
-  "date": "2026-11-16",
-  "hash": "6841f1241fd4c62f4b0ab31da17865045127efb4"
+  "date": "2026-12-15",
+  "hash": "fdb3698d5d30107acaf268d13a892a6c94cc4203"
  },
  "drinks/wine/pan/index.html": {
-  "date": "2026-11-16",
-  "hash": "fd6619f365d33f410b1850b4d6835b4f3d42fe2f"
+  "date": "2026-12-15",
+  "hash": "672e316e0cbcf7db9ca991397e0907e445a374aa"
  },
  "drinks/wine/range/index.html": {
-  "date": "2026-11-16",
-  "hash": "1cb9dac640dbc8c04e293bcec645f11d5aa8e1c4"
+  "date": "2026-12-15",
+  "hash": "85c4b0c9391b4eb0a3cc8b98a3a5cc040f82c734"
  },
  "index.html": {
-  "date": "2026-11-16",
-  "hash": "c903f2b3b8eb43a33e73c65cfe29d4fd0d72392a"
+  "date": "2026-12-15",
+  "hash": "509e080154cb048d8886ec2c08f3eee6143b73a5"
  },
  "ingredients/aburaage/index.html": {
-  "date": "2026-11-16",
-  "hash": "c7d7c35eb9d4fb0fabfe91e58058948e218fc940"
+  "date": "2026-12-15",
+  "hash": "962245869b0cbb8ebfa8ab28d7ece0b3caa43405"
  },
  "ingredients/bacon/index.html": {
-  "date": "2026-11-16",
-  "hash": "4a1912a5ff1a973dd89a58efc2dcf79352d93c8c"
+  "date": "2026-12-15",
+  "hash": "adfd5bc9bf95a110551989759d92579e23bd2a91"
  },
  "ingredients/beef/index.html": {
-  "date": "2026-11-16",
-  "hash": "51765851d2b8a26de7c7c7c6363900d76c5b70e7"
+  "date": "2026-12-15",
+  "hash": "75e066f560202f03bf3d7bed601081645f5779bc"
  },
  "ingredients/cabbage/index.html": {
-  "date": "2026-11-16",
-  "hash": "bd08f17d87a27439874b523246f8f5d353dc5c64"
+  "date": "2026-12-15",
+  "hash": "b65c211ac21d353616681ec6907d6e37bb2c4ed0"
  },
  "ingredients/carrot/index.html": {
-  "date": "2026-11-16",
-  "hash": "cb4b0abc3926f14e922c947fc93b9e03ea1b3cec"
+  "date": "2026-12-15",
+  "hash": "21690c241b4e30033cc108d5984bd9ac91e3540c"
  },
  "ingredients/cheese/index.html": {
-  "date": "2026-11-16",
-  "hash": "f8d370260cef72d3b6c258d29342cf2ee6c4d2aa"
+  "date": "2026-12-15",
+  "hash": "3fd0c0d9ab3288b408edd4d121fde806b7dd1b56"
  },
  "ingredients/chicken/index.html": {
-  "date": "2026-11-16",
-  "hash": "a93b9e7cf9204d5fa790a296025e3be2fbeec15e"
+  "date": "2026-12-15",
+  "hash": "58ebc69794cc1656580cee2e6e33f66d7c2bf1c3"
  },
  "ingredients/cucumber/index.html": {
-  "date": "2026-11-16",
-  "hash": "af306a563c56639d6cdd9fdf582e92075436b1cd"
+  "date": "2026-12-15",
+  "hash": "ea4c9aa5a799bc6a6839bb49ff0dc2e1705f81c0"
  },
  "ingredients/daikon/index.html": {
-  "date": "2026-11-16",
-  "hash": "b93d3a6689556f8c2cb8e0655b08f457907b9cd1"
+  "date": "2026-12-15",
+  "hash": "07d21114821bc39c758ad9f16f2072cdb7ad024d"
  },
  "ingredients/egg/index.html": {
-  "date": "2026-11-16",
-  "hash": "dda699801a1527a069e40861e18ba6038bde3fcf"
+  "date": "2026-12-15",
+  "hash": "7b582c8efc557d1f031676c39c1fbf522c4033cb"
  },
  "ingredients/ham/index.html": {
-  "date": "2026-11-16",
-  "hash": "a03932f2446d225dfe543727fdfc2f11c9dafbaf"
+  "date": "2026-12-15",
+  "hash": "07cfa958dbc049c6a9dd2411167044543a99b4e9"
  },
  "ingredients/mushroom/index.html": {
-  "date": "2026-11-16",
-  "hash": "cae104283c1257f588b31d988c706199cb6a5358"
+  "date": "2026-12-15",
+  "hash": "4310fc570e4ee9de454c516c355d79222812512b"
  },
  "ingredients/nerimono/index.html": {
-  "date": "2026-11-16",
-  "hash": "9cb36e4e470a2c596a144d58c7655b9e9b32360d"
+  "date": "2026-12-15",
+  "hash": "66c572c6aadfd175f4e81f4377b9de4d6d5aae8c"
  },
  "ingredients/onion/index.html": {
-  "date": "2026-11-16",
-  "hash": "0089210d737311756cec6b630b35585e440cb142"
+  "date": "2026-12-15",
+  "hash": "a0e653a02d386b406fea84a2b56cb02fc3c097a3"
  },
  "ingredients/piman/index.html": {
-  "date": "2026-11-16",
-  "hash": "92e54a98c980777f85b1791ea8fad3fb0f0a3aa0"
+  "date": "2026-12-15",
+  "hash": "c0c117dfc0cebc8eca9d7f8c4b50899f5bda2bbe"
  },
  "ingredients/pork/index.html": {
-  "date": "2026-11-16",
-  "hash": "dbcefa4a6ddf8a06417873ef2ddcd784346d2f34"
+  "date": "2026-12-15",
+  "hash": "11888633992833ab3934706eb00b4d78e6bc584b"
  },
  "ingredients/potato/index.html": {
-  "date": "2026-11-16",
-  "hash": "29e26d96c0bbcb41c1bbd357ca9c42cc03544541"
+  "date": "2026-12-15",
+  "hash": "51594ceed95c87bc06430077a843ec3bf2ea243f"
  },
  "ingredients/shrimp/index.html": {
-  "date": "2026-11-16",
-  "hash": "f28b093ae9ba57061000e49e5a25a2ddb1f0008a"
+  "date": "2026-12-15",
+  "hash": "642d83f018613b7bd6bf984f764f79290e6061a6"
  },
  "ingredients/tofu/index.html": {
-  "date": "2026-11-16",
-  "hash": "db84e885cb9d60c4b9c73d8f4e6c516e0b68c30b"
+  "date": "2026-12-15",
+  "hash": "2f7877c7561ae1557e61c4e45d1a9529147d7107"
  },
  "ingredients/tomato/index.html": {
-  "date": "2026-11-16",
-  "hash": "871b628e509dfa736602697b6734fde035468930"
+  "date": "2026-12-15",
+  "hash": "7f2f9c3158adbe1c12088d8d0493ce7a79b4602e"
  },
  "ingredients/tuna/index.html": {
-  "date": "2026-11-16",
-  "hash": "17d6039e24940d949a3fd45899ae4cca4b43e94f"
+  "date": "2026-12-15",
+  "hash": "8e4ad7946188797c3557f56f011d62b8443ef7e6"
  },
  "news/index.html": {
-  "date": "2026-11-16",
-  "hash": "c47faf63e397f993cacb16e22e9ebbdba7806556"
+  "date": "2026-12-15",
+  "hash": "963aa045dda0ecdc956ca2cd65bdeeeb481876c3"
  },
  "recipes/aburaage-natto/index.html": {
-  "date": "2026-11-16",
-  "hash": "492d5a9b9ed58fb3313118b2302bb91ad77695c6"
+  "date": "2026-12-15",
+  "hash": "cd8b7680ddaadc949922e7f251de9230c1c30bd3"
  },
  "recipes/aburaage-negiponzu/index.html": {
-  "date": "2026-11-16",
-  "hash": "e1e1775f0a44a9e8aaae9729fa9b9817ace24d5c"
+  "date": "2026-12-15",
+  "hash": "e133d284401140d953015cf6de5f19da7f709714"
  },
  "recipes/aburaage-pizza/index.html": {
-  "date": "2026-11-16",
-  "hash": "ec512654e9e5f3db6ac9d54da34646e1be6a015e"
+  "date": "2026-12-15",
+  "hash": "402d6b0c6daa87d985053a993075fd739c67830d"
  },
  "recipes/aji-namerou/index.html": {
-  "date": "2026-11-16",
-  "hash": "8b77f8ad027d7da6f3875571bfa0db4634ae8153"
+  "date": "2026-12-15",
+  "hash": "91a2789e4d4a55126061033c1a1bfc0f21de5bf4"
  },
  "recipes/asari-sakamushi/index.html": {
-  "date": "2026-11-16",
-  "hash": "c09400a06071cc6490bcdc0f2919ce60d936ee74"
+  "date": "2026-12-15",
+  "hash": "d593cac3c154c4dab2740b6105672b26beb39d68"
  },
  "recipes/asparagus-bacon/index.html": {
-  "date": "2026-11-16",
-  "hash": "a3e25b99580c6cb3a8c6889c995586d48c78e293"
+  "date": "2026-12-15",
+  "hash": "ab41fb8e6bc0ff71c0e9c150046a7e979f77f15a"
  },
  "recipes/asparagus-cheese/index.html": {
-  "date": "2026-11-16",
-  "hash": "34563ae6e9253d6d8b45546e3f760bf8afab9285"
+  "date": "2026-12-15",
+  "hash": "1c44d31c5607173476946d3ae01e0f56f56cbf8f"
  },
  "recipes/atsuage-miso/index.html": {
-  "date": "2026-11-16",
-  "hash": "391c0354e0baabb228d524994c8f3a6e27606c39"
+  "date": "2026-12-15",
+  "hash": "8101fa11b49ffacaeeb462e67f7aebebc906cff8"
  },
  "recipes/atsuage-oyster/index.html": {
-  "date": "2026-11-16",
-  "hash": "41eddda433db063482b039504dabca008f910471"
+  "date": "2026-12-15",
+  "hash": "15e7e58546e8c96b3daf9f5153b7118230d9b0ab"
  },
  "recipes/avocado-egg/index.html": {
-  "date": "2026-11-16",
-  "hash": "9fb6a658d1348d030f574ad325d0c18cb52dd477"
+  "date": "2026-12-15",
+  "hash": "4f401ccfeb12efa07d8541f84bae681344a4f58b"
  },
  "recipes/avocado-wasabi/index.html": {
-  "date": "2026-11-16",
-  "hash": "2fda872254ca92f5ea193b2e765dd3470c6bfa5b"
+  "date": "2026-12-15",
+  "hash": "6fdd9b4dec0ea49402ee1e071173ccec53643485"
  },
  "recipes/broccoli-okakamayo/index.html": {
-  "date": "2026-11-16",
-  "hash": "87ca9f60a87c810c0d0d0ffe32d16757dc6552e3"
+  "date": "2026-12-15",
+  "hash": "50b0caec986001dd21d5e33cbb7071c50280e226"
  },
  "recipes/bruschetta/index.html": {
-  "date": "2026-11-16",
-  "hash": "64c999ec6fe943e1e7529281cc7bf42dac4bc6fe"
+  "date": "2026-12-15",
+  "hash": "8d42a85d77bee3ed3fb2d87945124584c71d9305"
  },
  "recipes/bulgogi/index.html": {
-  "date": "2026-11-16",
-  "hash": "6868aaa17ef70c84ea08e08c8014587f17f6ca9e"
+  "date": "2026-12-15",
+  "hash": "a3f5ddaf869ebafab94941b07d13ae7b3b1174db"
  },
  "recipes/buri-teriyaki/index.html": {
-  "date": "2026-11-16",
-  "hash": "ab55230c56e116642ddd8582573ae813f5d3ec04"
+  "date": "2026-12-15",
+  "hash": "9ce2729ac0a5f55281cf0d6e5b6d8bcde56614f7"
  },
  "recipes/buta-kimchi/index.html": {
-  "date": "2026-11-16",
-  "hash": "1312e29c9ea24e5d93ac3d92a2420e33f5ee28ce"
+  "date": "2026-12-15",
+  "hash": "ade1ad4648aa1fa7a24a895b9bc688924b993845"
  },
  "recipes/buta-misozuke/index.html": {
-  "date": "2026-11-16",
-  "hash": "f14da1eec6865472518735a3ad8643dc2104e6ed"
+  "date": "2026-12-15",
+  "hash": "e571e7a72c01b043a2ca0319cec4734fafc35911"
  },
  "recipes/buta-negishio-lemon/index.html": {
-  "date": "2026-11-16",
-  "hash": "9577660cbd0037b83f88fa6c40d85ddd8735ee53"
+  "date": "2026-12-15",
+  "hash": "3364801c13c689b47bff579711f9287c21b91f31"
  },
  "recipes/buta-sate/index.html": {
-  "date": "2026-11-16",
-  "hash": "6eea0649804d1943f592f7e61aa6aafda7128f60"
+  "date": "2026-12-15",
+  "hash": "149b0e3c055fdf85ec90dd2aa4065cebabd4915f"
  },
  "recipes/butabara-moyashi/index.html": {
-  "date": "2026-11-16",
-  "hash": "db77503e67408085c9fe4dfcca5897f2b65182ac"
+  "date": "2026-12-15",
+  "hash": "eb27238a8ae3c88fc56c2c398e9a3827bfecac67"
  },
  "recipes/butamaki-okura/index.html": {
-  "date": "2026-11-16",
-  "hash": "a94218445d7969ba50276badf68804f255be331d"
+  "date": "2026-12-15",
+  "hash": "04c3eef2e40dbf28155d01e952877ffee600992a"
  },
  "recipes/camembert-honey/index.html": {
-  "date": "2026-11-16",
-  "hash": "7130c86cd71219c81f0dd145f10f4ef40e447685"
+  "date": "2026-12-15",
+  "hash": "2c560f1a866c8bef2dfd5379f726513296d83fe6"
  },
  "recipes/caprese/index.html": {
-  "date": "2026-11-16",
-  "hash": "51b98e37391c30351a7c1ea44d07edd4f054e29f"
+  "date": "2026-12-15",
+  "hash": "a6d49dce2479e11dcf788379dc02b1a23bb84927"
  },
  "recipes/carrot-rapee/index.html": {
-  "date": "2026-11-16",
-  "hash": "6944341358ed927a1b39db2e7aae1e4261e86f04"
+  "date": "2026-12-15",
+  "hash": "8d956eec9b87e23da021b7c48f113613727b785f"
  },
  "recipes/celery-asazuke/index.html": {
-  "date": "2026-11-16",
-  "hash": "7e8679350954254b2bd664d0df4a8fe48c2a102a"
+  "date": "2026-12-15",
+  "hash": "0f2f8d4af997cb9ca8de1a2b70d2808e75ca0a4f"
  },
  "recipes/cheese-isobe/index.html": {
-  "date": "2026-11-16",
-  "hash": "fc29504608f1cbb0824425718719c4084619c825"
+  "date": "2026-12-15",
+  "hash": "b70e039ce9a59873cdcd90499e46498dc1a1e283"
  },
  "recipes/cheese-senbei/index.html": {
-  "date": "2026-11-16",
-  "hash": "fbd03ad2d2b7b9b58c04fcfb03d63288eac30325"
+  "date": "2026-12-15",
+  "hash": "6ff9f0ad351da59d87bb119f3ba2d275968a0c80"
  },
  "recipes/chicken-misomayo/index.html": {
-  "date": "2026-11-16",
-  "hash": "7f0537c86b24f9faf1d9a4f7895d180c84920163"
+  "date": "2026-12-15",
+  "hash": "592d7c4ffb29379e60a9f398cea3dc4e6efc5a2b"
  },
  "recipes/chicken-negishio/index.html": {
-  "date": "2026-11-16",
-  "hash": "63239bc570505abede67ace8f34254d78c6d962e"
+  "date": "2026-12-15",
+  "hash": "2916f5b542829f54d2689308eb8ff4373828d239"
  },
  "recipes/chikuwa-isobe/index.html": {
-  "date": "2026-11-16",
-  "hash": "e6ab1500990e7d311c5877fc36466ee589e101c6"
+  "date": "2026-12-15",
+  "hash": "cf9a155d8c2d3272b76a58b0fe7a97da7598551d"
  },
  "recipes/chikuwa-kyuri/index.html": {
-  "date": "2026-11-16",
-  "hash": "e3856291941502963a9b671af751a98ba90d3bf5"
+  "date": "2026-12-15",
+  "hash": "6612372e1138f6560eecc673481731cbe7ff7f51"
  },
  "recipes/chingensai-oyster/index.html": {
-  "date": "2026-11-16",
-  "hash": "2d48f9ee2681b5efa782eaa8a3fec6a91fdbdf44"
+  "date": "2026-12-15",
+  "hash": "76b33c8b6fb40142b757fc21091c4d7617ea37d6"
  },
  "recipes/corn-butter/index.html": {
-  "date": "2026-11-16",
-  "hash": "38a5472e444ee41908c07a55afd7e98cf82b3eee"
+  "date": "2026-12-15",
+  "hash": "034749bab1614ff9b7020152bed9cc93fef65d3d"
  },
  "recipes/corn-cheese/index.html": {
-  "date": "2026-11-16",
-  "hash": "97f83ebb37562764850601cceae9c7bc9bce7379"
+  "date": "2026-12-15",
+  "hash": "e6de8a9f1c2bb1a50a5d806a4917442f585f9fcb"
  },
  "recipes/cornedbeef-onion/index.html": {
-  "date": "2026-11-16",
-  "hash": "9d4e2b669ee045031e8dafab3ec642a1ce6f88fb"
+  "date": "2026-12-15",
+  "hash": "e56c73c405c7980ab642a2ee06bfaad516ffb92c"
  },
  "recipes/creamcheese-gochujang/index.html": {
-  "date": "2026-11-16",
-  "hash": "aac8b4ddd7e9866e12373734999a7c814733fe28"
+  "date": "2026-12-15",
+  "hash": "9442d94d540c1da4c2274977bc784c400d87b7da"
  },
  "recipes/creamcheese-okaka/index.html": {
-  "date": "2026-11-16",
-  "hash": "7dcf7fad78aec630f745e3f5fa903f51657dbe94"
+  "date": "2026-12-15",
+  "hash": "1a83f19ffabacdbab6883016ba9bd898e8bb07b1"
  },
  "recipes/daikon-hotate/index.html": {
-  "date": "2026-11-16",
-  "hash": "be69d2b09f7f2ecb110273734b2b8f85fec1427b"
+  "date": "2026-12-15",
+  "hash": "fb7edcb809b769cc3a1838e8d5ac9cf348eed74a"
  },
  "recipes/daizu-curry/index.html": {
-  "date": "2026-11-16",
-  "hash": "306ca85bdc5fb9265d932c1f550addad1e827d1b"
+  "date": "2026-12-15",
+  "hash": "bb359e1d67d02b20e90700ebfbf218205a84882f"
  },
  "recipes/dakgalbi/index.html": {
-  "date": "2026-11-16",
-  "hash": "b208a45f3e94edba7a303f964c45bec1c66b2a27"
+  "date": "2026-12-15",
+  "hash": "45f8b4d8d473117fb75a2fd71cc4effb5f08f0f1"
  },
  "recipes/dashimaki/index.html": {
-  "date": "2026-11-16",
-  "hash": "7c50eb5dbbd8000c13ad62342b0e4dd1a5aaa9de"
+  "date": "2026-12-15",
+  "hash": "3e2e433832df72a4e68f8bd83fc3ff2c2d493541"
  },
  "recipes/deviled-egg/index.html": {
-  "date": "2026-11-16",
-  "hash": "681df3c1710694114fc69c10893374c8c87a81bf"
+  "date": "2026-12-15",
+  "hash": "6e95f282451ea18d859cb11b66f32c955a13cffc"
  },
  "recipes/ebi-avocado/index.html": {
-  "date": "2026-11-16",
-  "hash": "d234520cb7bb3f7493ed03de0fc2365bcdeef813"
+  "date": "2026-12-15",
+  "hash": "51fda9c37bcbbbf850bea25583a1c0fa938e438b"
  },
  "recipes/ebi-broccoli/index.html": {
-  "date": "2026-11-16",
-  "hash": "4b54dd84698e039984dbd629c1bdff707ccae987"
+  "date": "2026-12-15",
+  "hash": "f92e35ffc9338a8dcac9d447c23b438c22d1c226"
  },
  "recipes/ebi-chili/index.html": {
-  "date": "2026-11-16",
-  "hash": "b701ee7b82cf7ba71f1eb7f7025fad24e9c670e6"
+  "date": "2026-12-15",
+  "hash": "764ca80d4cfc9968b698a057a4b94f12fe6d205a"
  },
  "recipes/ebi-mayo/index.html": {
-  "date": "2026-11-16",
-  "hash": "eeb10482ec61ee661f7ed9ef3decd692ccc5d77a"
+  "date": "2026-12-15",
+  "hash": "0ac6c5bdd2691d95be1bc36e300984f574733256"
  },
  "recipes/edamame-peperoncino/index.html": {
-  "date": "2026-11-16",
-  "hash": "535c23c3d2b2572e9a2be8fb3157fd9a68ef377e"
+  "date": "2026-12-15",
+  "hash": "34a6c385ef92c9f4e4513f628a00c686f7ee111f"
  },
  "recipes/eihire-aburi/index.html": {
-  "date": "2026-11-16",
-  "hash": "71a4d478b5ebb1714245aff54a2fb28837a26681"
+  "date": "2026-12-15",
+  "hash": "245b18e41b36cf4b2a698b99527d0383708ff2fd"
  },
  "recipes/enoki-bacon/index.html": {
-  "date": "2026-11-16",
-  "hash": "4cc983d1f54eccff924bc1bd57462d96d6b2e479"
+  "date": "2026-12-15",
+  "hash": "188af934d622952c9d1ed1a0efee9e757b99f778"
  },
  "recipes/enoki-nametake/index.html": {
-  "date": "2026-11-16",
-  "hash": "a6dc2779b177266a00691da0ad881d47cfebb717"
+  "date": "2026-12-15",
+  "hash": "c31e2a35b4c170f88d8c983f3b7cad1ec2b45623"
  },
  "recipes/eringi-butter/index.html": {
-  "date": "2026-11-16",
-  "hash": "7f6a08d5ea4b5ab73b347a1706b78f8594f55ed4"
+  "date": "2026-12-15",
+  "hash": "556ef8a45ee58f433cdfac1bc9672438823b3ec1"
  },
  "recipes/eringi-gochujang/index.html": {
-  "date": "2026-11-16",
-  "hash": "6aeca55c708eaff0e745225d9ba30beb78d3088c"
+  "date": "2026-12-15",
+  "hash": "42b2acf1b8c75c7374b9b73f76f0b7cb8e0b346f"
  },
  "recipes/furofuki-daikon/index.html": {
-  "date": "2026-11-16",
-  "hash": "f6365891e377f03e8bd7a897057a0ec305a72a26"
+  "date": "2026-12-15",
+  "hash": "668f36b379265ba6fb774fb77350291de4a9239b"
  },
  "recipes/gapao-lettuce/index.html": {
-  "date": "2026-11-16",
-  "hash": "2a52f43d1507acef57f0ec28f2c41ef79995ae71"
+  "date": "2026-12-15",
+  "hash": "282b0ce8d801da6715c55d85d14ebc983759d975"
  },
  "recipes/garlic-shrimp/index.html": {
-  "date": "2026-11-16",
-  "hash": "a54d6d28a3069c93fd10ff2ae507e0acde7d9e0d"
+  "date": "2026-12-15",
+  "hash": "190d54cf5c82a5f78901d406865447a6d3cda215"
  },
  "recipes/german-potato/index.html": {
-  "date": "2026-11-16",
-  "hash": "298252f79ae70fc9f292027a1bfb5a6d425f885c"
+  "date": "2026-12-15",
+  "hash": "2e7b1df141737aabc04630d1edfa7a9b9c0bbbbb"
  },
  "recipes/gobo-chips/index.html": {
-  "date": "2026-11-16",
-  "hash": "40fd4a75a054f93cd6d20f6b6d77c0d60a43d1a9"
+  "date": "2026-12-15",
+  "hash": "b0f0cae3c682d90a5c161fce8e8117cac8ffd286"
  },
  "recipes/gorgonzola-honey/index.html": {
-  "date": "2026-11-16",
-  "hash": "f3d4d85d7d9370e4ebb600ccddc46ff0a8f2ffb3"
+  "date": "2026-12-15",
+  "hash": "90876cf3a80933e7f25d025155fd9e22b34f236d"
  },
  "recipes/goya-champuru/index.html": {
-  "date": "2026-11-16",
-  "hash": "5c2a3641863c536104cbd8acfc158506febb961d"
+  "date": "2026-12-15",
+  "hash": "41165f823b95c0610a33e3f14c0679aa343000af"
  },
  "recipes/gyoza-pizza/index.html": {
-  "date": "2026-11-16",
-  "hash": "91fb869f5011d16b1a4160e6f6a4cd0fd2ee6cf1"
+  "date": "2026-12-15",
+  "hash": "df1b4310dd5c2ecaf430cf90833fae55574d8408"
  },
  "recipes/gyu-cumin/index.html": {
-  "date": "2026-11-16",
-  "hash": "fb0299eb89f3b9d98e1ebf725d3de3b0105c9ad7"
+  "date": "2026-12-15",
+  "hash": "905f6991e684d815fcc4211fd49e12f28649790e"
  },
  "recipes/gyu-garlic/index.html": {
-  "date": "2026-11-16",
-  "hash": "93b51927e38f131ae77a654bfd5205bc40a1e6d9"
+  "date": "2026-12-15",
+  "hash": "cc51ddfb6f1aaf821f4402782aa850a27a62c710"
  },
  "recipes/gyu-negimaki/index.html": {
-  "date": "2026-11-16",
-  "hash": "c32b6d6830fcf1b44ef6af751390bc024ac0bd15"
+  "date": "2026-12-15",
+  "hash": "16be9afbd9c0569e14e2ab706e30d1bf6bb19747"
  },
  "recipes/gyu-shigure/index.html": {
-  "date": "2026-11-16",
-  "hash": "8967107d9b886a04bda2b453c0954809d1fea8c8"
+  "date": "2026-12-15",
+  "hash": "a002179b38a7afb71d49e94953a930cb8669a3bd"
  },
  "recipes/hakusai-millefeuille/index.html": {
-  "date": "2026-11-16",
-  "hash": "bbcc35adcc6220fd7c80b7ecec01c9c334809252"
+  "date": "2026-12-15",
+  "hash": "caf98799af32dd79a283d431f8eeb981802a18e9"
  },
  "recipes/ham-macaroni-salad/index.html": {
-  "date": "2026-11-16",
-  "hash": "4a43f6ce8bb1ba57d84f193fe22521a6ba08390a"
+  "date": "2026-12-15",
+  "hash": "476718f05d7546f5b7bff0a7eb2eb3e52902e887"
  },
  "recipes/ham-steak/index.html": {
-  "date": "2026-11-16",
-  "hash": "460c151eb86a1c3f7767c421d7a6820677f2acd5"
+  "date": "2026-12-15",
+  "hash": "c996e560dd8976ad5c2d0480103d6f0b91cc2dc9"
  },
  "recipes/hanpen-cheese/index.html": {
-  "date": "2026-11-16",
-  "hash": "ba31a3aad40e135438ded19326c249cd5d2265e3"
+  "date": "2026-12-15",
+  "hash": "c5bf452169f9bdcb0fba22fcabda4f43a244de97"
  },
  "recipes/hoikoro/index.html": {
-  "date": "2026-11-16",
-  "hash": "9dae636e705b956b61e3ffdcc1097a01b4018bcf"
+  "date": "2026-12-15",
+  "hash": "4696572169068ad389b0542a418025616f46feed"
  },
  "recipes/horenso-goma/index.html": {
-  "date": "2026-11-16",
-  "hash": "1e7d13e31d84801e420e4ccba5c6ceafc3f2ffd2"
+  "date": "2026-12-15",
+  "hash": "537af30bb5063ce8bce42326272544f378a54a58"
  },
  "recipes/hotate-butter/index.html": {
-  "date": "2026-11-16",
-  "hash": "9838657168e07e0fab69bd18b551c04ed3f6315b"
+  "date": "2026-12-15",
+  "hash": "a899b4a7041a60f8d75a0ac396f8b6e0e44ae7c9"
  },
  "recipes/iburigakko-cheese/index.html": {
-  "date": "2026-11-16",
-  "hash": "5781e99006af6f9f9231f6ca7e83010bf10a4ac1"
+  "date": "2026-12-15",
+  "hash": "b6ec2cb22499b30b028cd8a8a994b659e37e3e43"
  },
  "recipes/ika-butter/index.html": {
-  "date": "2026-11-16",
-  "hash": "75a2c13cdea73c9335338f3e0d5e7490e09cd10a"
+  "date": "2026-12-15",
+  "hash": "3a605f2f6d3a5f4a83f17655452d726ba3983a8c"
  },
  "recipes/ika-gochujang/index.html": {
-  "date": "2026-11-16",
-  "hash": "1e5506f32924c4ec103d99abdbf7a61a58c67e20"
+  "date": "2026-12-15",
+  "hash": "7eee84f061248a8e9e4258b490cbe8f03fd6c809"
  },
  "recipes/ika-mekabu/index.html": {
-  "date": "2026-11-16",
-  "hash": "21d69844f01b1190176e9906c45c4a5f90614af6"
+  "date": "2026-12-15",
+  "hash": "863b9c8d16fffe67b42d82ce5f25afdd4c9c2a07"
  },
  "recipes/ikura-oroshi/index.html": {
-  "date": "2026-11-16",
-  "hash": "5b87d4e39821435dfb1fbb11f2402830be748425"
+  "date": "2026-12-15",
+  "hash": "0c8f76d0d17b85dd452ea6d5df715b3b50e3d678"
  },
  "recipes/ingen-sichuan/index.html": {
-  "date": "2026-11-16",
-  "hash": "52aba5083e9603c4b92ec47249be418409d4233a"
+  "date": "2026-12-15",
+  "hash": "e93c293048ad3432c04aca0a29a6d5de28bd1216"
  },
  "recipes/iwashi-panko/index.html": {
-  "date": "2026-11-16",
-  "hash": "81ae12df7cfbd199b541e93c9b0f2ac2d63b53fc"
+  "date": "2026-12-15",
+  "hash": "23a7e68d9f58e9616b50eb721e7284860bcfe7c7"
  },
  "recipes/jaga-sanra/index.html": {
-  "date": "2026-11-16",
-  "hash": "5009f26f8b15c099c22847a6607afe61106cd25c"
+  "date": "2026-12-15",
+  "hash": "1ac3af10c3ff2c7d68437cb4217d614a5ec0b080"
  },
  "recipes/jako-piman/index.html": {
-  "date": "2026-11-16",
-  "hash": "0eb8e0601796eaeb65a793fabeb36b643218a676"
+  "date": "2026-12-15",
+  "hash": "d4f5ccf243e80ce2b901e5d15a24c29fb1693b8e"
  },
  "recipes/kabocha-cheese-salad/index.html": {
-  "date": "2026-11-16",
-  "hash": "2b56d39b419c8093f6dd6f9e8cd69c2901d1a774"
+  "date": "2026-12-15",
+  "hash": "a3bd52e83102e4968dac6a33e9a00dd60edf1dba"
  },
  "recipes/kabocha-cumin/index.html": {
-  "date": "2026-11-16",
-  "hash": "d570576091f3696c35b44af1c89ca7a1e6e8f9a9"
+  "date": "2026-12-15",
+  "hash": "8abf2bec133e274522c5566602534921c2754b3a"
  },
  "recipes/kabu-lemon/index.html": {
-  "date": "2026-11-16",
-  "hash": "4c22ae3aeb06332964ad86d96751ea847db81e9d"
+  "date": "2026-12-15",
+  "hash": "31c90bae1c9a77af439d605a9eaf4994c18c7ccd"
  },
  "recipes/kajiki-tandoori/index.html": {
-  "date": "2026-11-16",
-  "hash": "a41b28a2f0f879018755b4e8e7228a34f851a3dd"
+  "date": "2026-12-15",
+  "hash": "2bacf1b684c8819111b6828e4dc711f30b165650"
  },
  "recipes/kamaboko-mentai/index.html": {
-  "date": "2026-11-16",
-  "hash": "925802d742cdd6a8b0741c053609a71cde3eb239"
+  "date": "2026-12-15",
+  "hash": "25fcf278492482899a0c9cc59fdf8459e299cd5f"
  },
  "recipes/kanikama-kyuri/index.html": {
-  "date": "2026-11-16",
-  "hash": "53ed465f82514852f909f57d5638bb835f3796e0"
+  "date": "2026-12-15",
+  "hash": "203a6148b612db4afa268057cc1ffe8b35476742"
  },
  "recipes/katsuo-tataki/index.html": {
-  "date": "2026-11-16",
-  "hash": "8f95cc78bca276e0e38643f92bcca32b3d35c29c"
+  "date": "2026-12-15",
+  "hash": "b83f1bcf132d2fdb7c1932d9135b2d314d627f2d"
  },
  "recipes/keranchim/index.html": {
-  "date": "2026-11-16",
-  "hash": "fb880d3d68e3bdedb6fffd52db1ed9d249870465"
+  "date": "2026-12-15",
+  "hash": "7e85987f0900fd0d585300c51909b36fe50755f5"
  },
  "recipes/kimchi-yakko/index.html": {
-  "date": "2026-11-16",
-  "hash": "48cd7c64c3d5ae7b09add15f2d6f55996d69b34b"
+  "date": "2026-12-15",
+  "hash": "8dad75425fb3f499a94d0679e30930c48a1d8a6d"
  },
  "recipes/kinoko-marinade/index.html": {
-  "date": "2026-11-16",
-  "hash": "1cd43de702859f48730134b2e234666031ac271c"
+  "date": "2026-12-15",
+  "hash": "d8ea6393a460f3dc050b17f870527d6db0907214"
  },
  "recipes/komatsuna-nampla/index.html": {
-  "date": "2026-11-16",
-  "hash": "93dda1ad569bed1515d6f1918bfa027efef803e5"
+  "date": "2026-12-15",
+  "hash": "8408d52888d16dc682bc1d45b8ed405288fdbcc7"
  },
  "recipes/konnyaku-pirikara/index.html": {
-  "date": "2026-11-16",
-  "hash": "8da03859145a3fd8c5729f44adc562eb033b7337"
+  "date": "2026-12-15",
+  "hash": "a75e005bc87cd68643b33ffc87848ff93330fccc"
  },
  "recipes/koya-karaage/index.html": {
-  "date": "2026-11-16",
-  "hash": "c66b0567ced0c98629573b5249823afa0b387ad7"
+  "date": "2026-12-15",
+  "hash": "a65771b5e893b5bf06537794d8b4917f84b9f307"
  },
  "recipes/maguro-yukke/index.html": {
-  "date": "2026-11-16",
-  "hash": "ac926e2c9fc22658f9c94f436ffc6a20fa83b8d7"
+  "date": "2026-12-15",
+  "hash": "f7b167858f029434acb538d963f157367f156558"
  },
  "recipes/maitake-ponzu/index.html": {
-  "date": "2026-11-16",
-  "hash": "73dcf6c6be22c489a134615d5596d3d2dca92e00"
+  "date": "2026-12-15",
+  "hash": "be9cef4accf532c4efa1175bf4cd04167a17d734"
  },
  "recipes/mentai-dip/index.html": {
-  "date": "2026-11-16",
-  "hash": "92721c728b43bd37e21f1363f30a24c708ba1d23"
+  "date": "2026-12-15",
+  "hash": "401320f369a0aeb20e1235e1d84f2a087c27ce02"
  },
  "recipes/mentai-potesala/index.html": {
-  "date": "2026-11-16",
-  "hash": "391a7bb57c4d56515a05bcc7ade839dc276984eb"
+  "date": "2026-12-15",
+  "hash": "9612ad0e64d2ec04863311c7a748fda4d7dba2ee"
  },
  "recipes/mochi-cheese-nori/index.html": {
-  "date": "2026-11-16",
-  "hash": "020d8d502d7f438af9fdb96a20c9ae6e3b1ccd80"
+  "date": "2026-12-15",
+  "hash": "2ad18bd88fd14daa7287a67d23c3dba7062bd785"
  },
  "recipes/moyashi-namul/index.html": {
-  "date": "2026-11-16",
-  "hash": "ddba885661eb5ded71d7e628c7c11a218577101e"
+  "date": "2026-12-15",
+  "hash": "f330d600dfe9ad2237b6b69ad9ccbcf1836bf753"
  },
  "recipes/mozzarella-panko/index.html": {
-  "date": "2026-11-16",
-  "hash": "3b5a6020c788de54ef147821aa31e7bf0389cf53"
+  "date": "2026-12-15",
+  "hash": "f95b9543c12498b2444f90b4a6120a907e0df944"
  },
  "recipes/mugen-piman/index.html": {
-  "date": "2026-11-16",
-  "hash": "c827357a78284d87badb6718f10d043d2a04c666"
+  "date": "2026-12-15",
+  "hash": "0322314cc122b80bb63784d67ed9fbe2163ca105"
  },
  "recipes/mune-panko-yaki/index.html": {
-  "date": "2026-11-16",
-  "hash": "951dd57cc6cfd9d19596009cdf3d536f64031f4d"
+  "date": "2026-12-15",
+  "hash": "14c4d7f820ca40ee06db36c46c33b985234a3d07"
  },
  "recipes/mushroom-ajillo/index.html": {
-  "date": "2026-11-16",
-  "hash": "31c5d0e22c6cc26a0ac7f45d2291e95a4d4c7b38"
+  "date": "2026-12-15",
+  "hash": "2cef6a6e7468aa2ba3ac97eaa96451b071050ed8"
  },
  "recipes/mushroom-balsamic/index.html": {
-  "date": "2026-11-16",
-  "hash": "0f232e82aa9ff0152f67f119101379cee9723697"
+  "date": "2026-12-15",
+  "hash": "5aee8261c13f934c3e7a5b1e4362159e7cb15484"
  },
  "recipes/mushroom-escargot/index.html": {
-  "date": "2026-11-16",
-  "hash": "3bff71e63419ffaa293421d97c58a5ff752caaef"
+  "date": "2026-12-15",
+  "hash": "0c434debbb2f3a77b34ef2a9f428cf09986126b9"
  },
  "recipes/myoga-amazu/index.html": {
-  "date": "2026-11-16",
-  "hash": "9da0242ee7b534bd61002f763a771a68fe1e2b8c"
+  "date": "2026-12-15",
+  "hash": "14eab76d0f7c0c79f2a1be00091258b16f85a3d7"
  },
  "recipes/nachos/index.html": {
-  "date": "2026-11-16",
-  "hash": "aa54ecb2afa4b703ec7a9defa579f04c55afd925"
+  "date": "2026-12-15",
+  "hash": "c62a81f86c32ca56430ac3e565e3a28c99265300"
  },
  "recipes/nagaimo-butter/index.html": {
-  "date": "2026-11-16",
-  "hash": "a64373a248a10fa4abc69a11223b49b28da3ad26"
+  "date": "2026-12-15",
+  "hash": "fbb2c9f1ae4a59ae904e462988ccc1c56b2e864f"
  },
  "recipes/nagaimo-ume/index.html": {
-  "date": "2026-11-16",
-  "hash": "c7f31ce5bd9bc686845092b7cf7c8bb6101fb56a"
+  "date": "2026-12-15",
+  "hash": "d2230f7b97e73ddd3bb3d73ce8a63b668b900ae1"
  },
  "recipes/namaham-cheese/index.html": {
-  "date": "2026-11-16",
-  "hash": "2584fbde69ab1838306390bcac0bdc806809be55"
+  "date": "2026-12-15",
+  "hash": "b0d074d9d9b9ede3c395c2db267bca3e072a8323"
  },
  "recipes/namaham-kaki/index.html": {
-  "date": "2026-11-16",
-  "hash": "62c227748d86491915c06b4a024c353a14231ee2"
+  "date": "2026-12-15",
+  "hash": "ec3272dbb1920889ae33fd50d934b24b4024e3b4"
  },
  "recipes/nasu-chukadare/index.html": {
-  "date": "2026-11-16",
-  "hash": "a73cb98f34b4c0baa5ccf5fee05aa25653dba043"
+  "date": "2026-12-15",
+  "hash": "7a4f09aea88c0a62f660976ccaffbd8667fa2c80"
  },
  "recipes/nasu-dengaku/index.html": {
-  "date": "2026-11-16",
-  "hash": "ccaca162786b9e0da845755ec3cd85a7cc168017"
+  "date": "2026-12-15",
+  "hash": "ea5d91034c50b406d9b8550bc9bdd314f54298ea"
  },
  "recipes/natto-takuan/index.html": {
-  "date": "2026-11-16",
-  "hash": "ad41cb9985300d513794d5a59a43e79121b60da5"
+  "date": "2026-12-15",
+  "hash": "589505d69c97e1f56bff5316fa3dccf3a402f044"
  },
  "recipes/negi-chashu/index.html": {
-  "date": "2026-11-16",
-  "hash": "67225b370f659aa44d582c709b190a455670649e"
+  "date": "2026-12-15",
+  "hash": "744079aa6a08224f1176c68dac3ba5e2935a8011"
  },
  "recipes/negi-grill/index.html": {
-  "date": "2026-11-16",
-  "hash": "f618ee4150eba9155be123bd65c4704096665240"
+  "date": "2026-12-15",
+  "hash": "bb810b9fb4e11ca6b827a8f1c1cb4ce0bb709df8"
  },
  "recipes/ninjin-shirishiri/index.html": {
-  "date": "2026-11-16",
-  "hash": "7aa2e43035015a5df77a2f0d71bfe19e245f6e5a"
+  "date": "2026-12-15",
+  "hash": "463559664c708906d749d8af43ec8b8c63779faa"
  },
  "recipes/nira-chijimi/index.html": {
-  "date": "2026-11-16",
-  "hash": "771d1f9c6897a04661fde1c988da64b3f3660ce9"
+  "date": "2026-12-15",
+  "hash": "95fa9cfc8bf968ee56bda3e1f15a510db7518fd0"
  },
  "recipes/nira-tama/index.html": {
-  "date": "2026-11-16",
-  "hash": "2b3a71d5f9706612f071b702279b898ded0982c4"
+  "date": "2026-12-15",
+  "hash": "5bbb2a01f2477763872247fecffd060b9ba1c45b"
  },
  "recipes/oil-sardine/index.html": {
-  "date": "2026-11-16",
-  "hash": "17f90ac231e52e9a672e6ff737eee0eb8895919c"
+  "date": "2026-12-15",
+  "hash": "8fb3bee0e6d24875cccbc6ff8b55973700e2e12c"
  },
  "recipes/okura-okaka/index.html": {
-  "date": "2026-11-16",
-  "hash": "d3d0d7f4dd1d8585fcbdc9c023b4c9ea0496b649"
+  "date": "2026-12-15",
+  "hash": "adaa241b130704c9ee9ca2051c83423aecc7e49f"
  },
  "recipes/onion-okaka/index.html": {
-  "date": "2026-11-16",
-  "hash": "3f2bb39f9723d6ccf4397f950d64afcc55e62cbb"
+  "date": "2026-12-15",
+  "hash": "ab2709c411c5a8d7f57641002c477ce23adf6087"
  },
  "recipes/ontama-kimchi/index.html": {
-  "date": "2026-11-16",
-  "hash": "5b2e74dc5d94165585284285c9ead90567a8a866"
+  "date": "2026-12-15",
+  "hash": "b09f82eb0398b5c56434fef37a30185a44701f3e"
  },
  "recipes/pajeori/index.html": {
-  "date": "2026-11-16",
-  "hash": "495ab2bd5ae7caada807a38340bc3ad8e568f9fe"
+  "date": "2026-12-15",
+  "hash": "41037eb84cfbf3c90dedc488993bc9d63de5561f"
  },
  "recipes/paprika-marinade/index.html": {
-  "date": "2026-11-16",
-  "hash": "4b096d5a00aa9b1ccb84bfa53c0b4c6870b90b56"
+  "date": "2026-12-15",
+  "hash": "08e32de64371c4895806a6f176c120f3bb0d8585"
  },
  "recipes/piman-maruyaki/index.html": {
-  "date": "2026-11-16",
-  "hash": "d8067eb660acffb5ca53c804aacdeb2aebe73456"
+  "date": "2026-12-15",
+  "hash": "60e12e01352d6b8563aa676c28b06820ad5b44db"
  },
  "recipes/pitan-tofu/index.html": {
-  "date": "2026-11-16",
-  "hash": "b9d1a23a540c4ea89e6e81b64edea5a1e837296f"
+  "date": "2026-12-15",
+  "hash": "6f1298098cbc9683966aa9a21d9bf1a6b8b7508b"
  },
  "recipes/potato-galette/index.html": {
-  "date": "2026-11-16",
-  "hash": "e5a063eb36937b1ae00fc9833ca089aa727d4f8e"
+  "date": "2026-12-15",
+  "hash": "dc73f1b2e661d3d0900e2969dd99c15d7f585683"
  },
  "recipes/radish-butter/index.html": {
-  "date": "2026-11-16",
-  "hash": "d9fa13f4cd98521ece092788add1d1d89462d374"
+  "date": "2026-12-15",
+  "hash": "40ab52520388370d92a94154aa5f0b731cd7aca5"
  },
  "recipes/range-butashabu/index.html": {
-  "date": "2026-11-16",
-  "hash": "f46a31969482511612f6d3bfd66cd505ed96a318"
+  "date": "2026-12-15",
+  "hash": "676385690555ca0e63a3e4ad7a0776125f93eb7b"
  },
  "recipes/range-fondue/index.html": {
-  "date": "2026-11-16",
-  "hash": "0f8483d293f11595e2b3872169cc408c3aa29b10"
+  "date": "2026-12-15",
+  "hash": "49f516c04aa0e14cd0bfa405695a6455e2908f81"
  },
  "recipes/range-japchae/index.html": {
-  "date": "2026-11-16",
-  "hash": "fa713a3d5d268229f3a6a506dbbdb0b70163d457"
+  "date": "2026-12-15",
+  "hash": "45eb8250eb33ba971017c3b70772f66ae15133e4"
  },
  "recipes/range-mapo/index.html": {
-  "date": "2026-11-16",
-  "hash": "1ed237a3588447bfbcb0299c4272d73718ab2e5a"
+  "date": "2026-12-15",
+  "hash": "6c436aea6b321cbb5f5c0258866b4970787a522c"
  },
  "recipes/range-shumai/index.html": {
-  "date": "2026-11-16",
-  "hash": "a4b9f36c6aee288d52357d69bdd39a70aba8c1d6"
+  "date": "2026-12-15",
+  "hash": "a0a7034cea946bfae0487f3d2ead81208623c19f"
  },
  "recipes/range-yudofu/index.html": {
-  "date": "2026-11-16",
-  "hash": "02464f54a58735b726b2ab72ac495f324f6f88b1"
+  "date": "2026-12-15",
+  "hash": "b54d7541bab2e33c2364a57a3bb5d738104d4a8c"
  },
  "recipes/renkon-kinpira/index.html": {
-  "date": "2026-11-16",
-  "hash": "9297d93cb186e5ff7fad68cf6e16aa55b9d9956d"
+  "date": "2026-12-15",
+  "hash": "fc5fc4bcdaf04e5879b84b977ef847b95f1fc487"
  },
  "recipes/renkon-steak/index.html": {
-  "date": "2026-11-16",
-  "hash": "c77f7f153163136fdb1cfccc0880197261323bf2"
+  "date": "2026-12-15",
+  "hash": "3e5096eabd142291f421dd99245a157c3bf9d926"
  },
  "recipes/roastbeef-yukke/index.html": {
-  "date": "2026-11-16",
-  "hash": "6d0f2b49af0be4f28dd0d6a8372a579e026332b1"
+  "date": "2026-12-15",
+  "hash": "555e7b857674d718632de442c336adbbb2bd854e"
  },
  "recipes/saba-lemon/index.html": {
-  "date": "2026-11-16",
-  "hash": "e9788640d7fad83da0417b649b75e76d9722e5dc"
+  "date": "2026-12-15",
+  "hash": "1b9c56285d1b50ca8ff41018e00adca6f94349d2"
  },
  "recipes/saba-tomato/index.html": {
-  "date": "2026-11-16",
-  "hash": "9ceaffd1d24fb093b329a6385358b7801b59def5"
+  "date": "2026-12-15",
+  "hash": "a1e0441ec6b4e16318e47cf465c77ecd93cde9fc"
  },
  "recipes/saladchicken-bangbangji/index.html": {
-  "date": "2026-11-16",
-  "hash": "977d8de4895ae5f187c500a92e4ccd8b334dbef8"
+  "date": "2026-12-15",
+  "hash": "dda65078e9839613cf9f9e39122478de98ea8143"
  },
  "recipes/salmon-chanchan/index.html": {
-  "date": "2026-11-16",
-  "hash": "09e49b16d7ade7d299d92185bdfc25c267fa9fa3"
+  "date": "2026-12-15",
+  "hash": "14aec8a0a3387466377c8b8d27c6de9b0ebeaf4d"
  },
  "recipes/salmon-foil/index.html": {
-  "date": "2026-11-16",
-  "hash": "26e5c5ffb34a2a80de92252d3dc4247113875cfd"
+  "date": "2026-12-15",
+  "hash": "3e93b75ed382b21acf194501634096ae3ae30d52"
  },
  "recipes/salmon-marinade/index.html": {
-  "date": "2026-11-16",
-  "hash": "1731cb946d60f1fe850554969d4b1423e0368ff4"
+  "date": "2026-12-15",
+  "hash": "285471e89ee7da0a4f27f5ed8652a47e39e9f8e6"
  },
  "recipes/salmon-poke/index.html": {
-  "date": "2026-11-16",
-  "hash": "34387161eb857dd24f49df19d268213bd177d1e5"
+  "date": "2026-12-15",
+  "hash": "00a050ace3fc796bc607282fc9a0aa56ead8c986"
  },
  "recipes/samgyeopsal/index.html": {
-  "date": "2026-11-16",
-  "hash": "0acb3f041a9dcc5ba675aa3ea4a3b4b93f1fe4df"
+  "date": "2026-12-15",
+  "hash": "6fd097d3d6b7cf5cac3247f51fa7423173b12f87"
  },
  "recipes/sanma-cheese/index.html": {
-  "date": "2026-11-16",
-  "hash": "1e34ce9c0a9cd96ba661b3e2bbfd9bc64da5d5e3"
+  "date": "2026-12-15",
+  "hash": "e9252602e99b262801a1f642c5e99b3601c92b22"
  },
  "recipes/sasami-umeshiso/index.html": {
-  "date": "2026-11-16",
-  "hash": "6627d526bf61fdb5395d87e35c0def296f309d56"
+  "date": "2026-12-15",
+  "hash": "85f9755d9008a8005f12dadb24af5f2132d58e33"
  },
  "recipes/sasami-wasabi/index.html": {
-  "date": "2026-11-16",
-  "hash": "71e443efd66a70b2f945986ea13abe322ad8c0fe"
+  "date": "2026-12-15",
+  "hash": "3c8d7ebb81b07125fc47e5486a7336815c524817"
  },
  "recipes/satoimo-yuzumiso/index.html": {
-  "date": "2026-11-16",
-  "hash": "6245e8388fba5ec5b1a7915fd57704885fd6362e"
+  "date": "2026-12-15",
+  "hash": "cf0ae6a7008e98c92f4fdf72afb8c911d2e90674"
  },
  "recipes/satsumaage-aburi/index.html": {
-  "date": "2026-11-16",
-  "hash": "a165adda5efeb548b33cc3861addecbdcb90aa22"
+  "date": "2026-12-15",
+  "hash": "406adcda0383b8ea6e230594638f580f92acd311"
  },
  "recipes/satsumaimo-butter/index.html": {
-  "date": "2026-11-16",
-  "hash": "1ee32b76a945d2167a3983a5409dd4c5fa918c78"
+  "date": "2026-12-15",
+  "hash": "918b1561c7d6034c67857e12657bebfbbf75e695"
  },
  "recipes/sausage-cabbage/index.html": {
-  "date": "2026-11-16",
-  "hash": "c4ebc9c0d94a24f622376108118c5a49d28413d3"
+  "date": "2026-12-15",
+  "hash": "17a414caeeee4bc5363b9d5db94110e180aeeca2"
  },
  "recipes/seafood-marinade/index.html": {
-  "date": "2026-11-16",
-  "hash": "ad62d01a85f61577fde6a86c40f0c4a5aea73425"
+  "date": "2026-12-15",
+  "hash": "8b494964f1a7e910aeb7793b675390c1472f8f36"
  },
  "recipes/shiitake-mayo/index.html": {
-  "date": "2026-11-16",
-  "hash": "59e3eda92f98f3e6f58483d392c8b0066ecdc913"
+  "date": "2026-12-15",
+  "hash": "ba8067a8e906607a307f301749ae3a0e0836d14b"
  },
  "recipes/shimesaba-yakumi/index.html": {
-  "date": "2026-11-16",
-  "hash": "7724b4d750337886cb0d07aa6a965576b1e388f8"
+  "date": "2026-12-15",
+  "hash": "012f9b4d6ac7b0bc3bfc7fd6548d785f8d12af5a"
  },
  "recipes/shintama-range/index.html": {
-  "date": "2026-11-16",
-  "hash": "fe8b28b79c8305279e20d52fc078dd37df16ce57"
+  "date": "2026-12-15",
+  "hash": "d32e1608d6d159b7fb93888b4928cbad3633e7cb"
  },
  "recipes/shiodare-cabbage/index.html": {
-  "date": "2026-11-16",
-  "hash": "c3b3bc7205841fb6516c863f2f615a4166391105"
+  "date": "2026-12-15",
+  "hash": "b3fe2b33e63887a816029fef4cf534f13bc97df8"
  },
  "recipes/shiokara-jagabutter/index.html": {
-  "date": "2026-11-16",
-  "hash": "88052c92b3ccb8db321d1433eda154b69ff39cd0"
+  "date": "2026-12-15",
+  "hash": "da9a05c60328672a959cae168047a8df9aece624"
  },
  "recipes/shirasu-yakko/index.html": {
-  "date": "2026-11-16",
-  "hash": "b1dc8a5bce8b9e008b79d1d5554ea4887d6a6caf"
+  "date": "2026-12-15",
+  "hash": "be52a4c5939e73ce6936ea3256dd7fff45a36dbf"
  },
  "recipes/shishamo/index.html": {
-  "date": "2026-11-16",
-  "hash": "25c7f196539c2bf8beab1611e0fe6ff381ad7ddb"
+  "date": "2026-12-15",
+  "hash": "21d7fae8a99e6c4407e3d44304c5d35dff113ff0"
  },
  "recipes/shogayaki/index.html": {
-  "date": "2026-11-16",
-  "hash": "1e9acc97511649ed987fbff97878f997cd4908da"
+  "date": "2026-12-15",
+  "hash": "3edb5596f896b0dccccc2bfa04dbf79179b193a8"
  },
  "recipes/shungiku-salad/index.html": {
-  "date": "2026-11-16",
-  "hash": "83d78bbd6cd33c17ef2abf465b34041734fb84ce"
+  "date": "2026-12-15",
+  "hash": "0eaaf031d742eb2bb870d9f935161803d74cee96"
  },
  "recipes/snap-pea-anchovy/index.html": {
-  "date": "2026-11-16",
-  "hash": "82ba5ba291251f1493aab78ce9124ef6c7c4cce5"
+  "date": "2026-12-15",
+  "hash": "69f75079825bc6c6c41851ddf1cff3b691ca05f9"
  },
  "recipes/somtam-daikon/index.html": {
-  "date": "2026-11-16",
-  "hash": "717fbcd8c5d74821bfd04acb485f7798196d76af"
+  "date": "2026-12-15",
+  "hash": "40863eed2244387649515c296575ccbf96eb4f7c"
  },
  "recipes/spanish-omelet/index.html": {
-  "date": "2026-11-16",
-  "hash": "bfe4976c1857c6172cfa454fafecff3bd4989c44"
+  "date": "2026-12-15",
+  "hash": "536bf34c13ef7ce395dfa274f9fb29294424941b"
  },
  "recipes/sugomori-tamago/index.html": {
-  "date": "2026-11-16",
-  "hash": "be804068f86a635e832f45b947a963f4b880c7d8"
+  "date": "2026-12-15",
+  "hash": "88e41f0f67a208ff70af0d54219e233a569d1e6d"
  },
  "recipes/sunagimo-garlic/index.html": {
-  "date": "2026-11-16",
-  "hash": "d454a7367e8244c9830d1d305f23c41447581d77"
+  "date": "2026-12-15",
+  "hash": "6c541842b1296b415ad086f59b8216f4943cf5ca"
  },
  "recipes/tai-negiyu/index.html": {
-  "date": "2026-11-16",
-  "hash": "6be937afb3eb1f35020b0395908af38c96df757e"
+  "date": "2026-12-15",
+  "hash": "e823b7a7077263bb763529a5c447e06aacc3ec61"
  },
  "recipes/tako-carpaccio/index.html": {
-  "date": "2026-11-16",
-  "hash": "1e076db1cfa6ee92757d94c0cb8a6558b95f9081"
+  "date": "2026-12-15",
+  "hash": "e8ed9fdf16da73889dd5262739070ae4c7b38846"
  },
  "recipes/tako-kimchi/index.html": {
-  "date": "2026-11-16",
-  "hash": "0dacb047f2cc79ff10d6cf1055dffdb0b4111330"
+  "date": "2026-12-15",
+  "hash": "3e58268f0055ad53884d305fa1e37e16ba1420ef"
  },
  "recipes/tandoori-chicken/index.html": {
-  "date": "2026-11-16",
-  "hash": "5639bf02da1db6c6debb87e1eb7e864ef3780cdb"
+  "date": "2026-12-15",
+  "hash": "c0a1c765684a5109f8f3a0afaf146aef82f6fdf5"
  },
  "recipes/tara-meuniere/index.html": {
-  "date": "2026-11-16",
-  "hash": "a18475b177204ef29b2df107d88d14bdf783ee6b"
+  "date": "2026-12-15",
+  "hash": "fe450209cf742fcc45ce04fe45d5ef1e76c5ca91"
  },
  "recipes/tarako-shirataki/index.html": {
-  "date": "2026-11-16",
-  "hash": "758b0a28f9ab5c54d112ad8c190770182891687c"
+  "date": "2026-12-15",
+  "hash": "dba45960ecc315825c99c19a76cc484f172e1759"
  },
  "recipes/tataki-gobo/index.html": {
-  "date": "2026-11-16",
-  "hash": "f8adbf1f351e6009ff88433852e21f6a8b8f840e"
+  "date": "2026-12-15",
+  "hash": "2ba13132122cd82d932b3c803009a8304570fb5f"
  },
  "recipes/tataki-kyuri/index.html": {
-  "date": "2026-11-16",
-  "hash": "72be8939aafb0d3d9b5b5927f831d521f5ad092c"
+  "date": "2026-12-15",
+  "hash": "23ed5aa5f40cef66058faf9bdcf2a0de9f138961"
  },
  "recipes/tebamoto-sujoyu/index.html": {
-  "date": "2026-11-16",
-  "hash": "9ed64a42823a771f884abbe56c3c15b43c572c98"
+  "date": "2026-12-15",
+  "hash": "f18b7c40cda195b6ffb14d84170b9af04cf87ca6"
  },
  "recipes/tebanaka-shio/index.html": {
-  "date": "2026-11-16",
-  "hash": "2a81045d9001873285ff465fef3fc1614407e03f"
+  "date": "2026-12-15",
+  "hash": "88bd33a61506e84d06cd89a8dc2bed2c530b1d9d"
  },
  "recipes/thai-cucumber/index.html": {
-  "date": "2026-11-16",
-  "hash": "5e7ae1364574a4dcad8da4a6b34d439973135b8a"
+  "date": "2026-12-15",
+  "hash": "12b256d16b5e1a8eb077233059afe7c981f21b9e"
  },
  "recipes/tofu-mochi/index.html": {
-  "date": "2026-11-16",
-  "hash": "f8bcc343d4e23cfcfa267d5531ed7a986731a56b"
+  "date": "2026-12-15",
+  "hash": "c1590fe56ca9de2c709621984d87ff79075914ed"
  },
  "recipes/tofu-shiokombu/index.html": {
-  "date": "2026-11-16",
-  "hash": "c0367d7349bc6fc06847ffe4bfa9bce05630a314"
+  "date": "2026-12-15",
+  "hash": "151d46ca0f103bf01e5a8144d781c5f3160f4a22"
  },
  "recipes/tofu-steak/index.html": {
-  "date": "2026-11-16",
-  "hash": "1223059a50061c504729139922afb72047148f17"
+  "date": "2026-12-15",
+  "hash": "32a15bc838731d7f81e962e2af8eba8fd474f435"
  },
  "recipes/tomato-marinade/index.html": {
-  "date": "2026-11-16",
-  "hash": "9b4ad2a7b08e0e16c8eb6e67de67d3a07936c5fc"
+  "date": "2026-12-15",
+  "hash": "6dcf6f9da98a81203c6d007d9c9925f906f45b48"
  },
  "recipes/tomato-shiokombu/index.html": {
-  "date": "2026-11-16",
-  "hash": "edd3cd41f24b4193b6d35adbee42bdd96a156f31"
+  "date": "2026-12-15",
+  "hash": "7a07831a022fcc4bed42fa5420bd3ff61ee54058"
  },
  "recipes/tomato-tamago/index.html": {
-  "date": "2026-11-16",
-  "hash": "3ff0cffcc99b19cf5b20cb79c08e0a9e0be40815"
+  "date": "2026-12-15",
+  "hash": "3d7e99c89a3be5d47eccb23ed331fcb6153840cf"
  },
  "recipes/tori-negima/index.html": {
-  "date": "2026-11-16",
-  "hash": "2762f906b0fe9195bd8f1038d3b8ac7aa62c39b1"
+  "date": "2026-12-15",
+  "hash": "1294c6b0df9344d07886fa14672f099574dbeb98"
  },
  "recipes/tori-tsukune/index.html": {
-  "date": "2026-11-16",
-  "hash": "295617e62f884787fa0de5ba85c48ef7462e86ee"
+  "date": "2026-12-15",
+  "hash": "b20d1d2eab7163c5d99fc16032251dd7869d703d"
  },
  "recipes/tori-yuzukosho-mushi/index.html": {
-  "date": "2026-11-16",
-  "hash": "e46c22130c1e89b4a7e9f06f7e0e67ffe21c00ed"
+  "date": "2026-12-15",
+  "hash": "ef9ee44eaca5e23e2925007ce876b0013956aa56"
  },
  "recipes/torikawa/index.html": {
-  "date": "2026-11-16",
-  "hash": "8c901e8c2e54f227a399ea29d96cc37c83d4b5c7"
+  "date": "2026-12-15",
+  "hash": "c980234960a0f9fde07dc002bd7bc70f9231198c"
  },
  "recipes/tunamayo-piman/index.html": {
-  "date": "2026-11-16",
-  "hash": "e5b04ced050a0468a5e6510a796cf9e5510b8ca6"
+  "date": "2026-12-15",
+  "hash": "ac1bf971c75a2a16de4c9d90f8fb5b4a2d0adb1b"
  },
  "recipes/uzura-bacon/index.html": {
-  "date": "2026-11-16",
-  "hash": "237703e6569e10b89de8f300076b42a6930fec4d"
+  "date": "2026-12-15",
+  "hash": "94214feaad1bbbdb31af0642fedeef4b2f43b6cd"
  },
  "recipes/yaki-shishito/index.html": {
-  "date": "2026-11-16",
-  "hash": "77eaa42d4044c74799efa2da49eefff14d507aaf"
+  "date": "2026-12-15",
+  "hash": "2bd502da9a0ea5cae1133bf7d2ea7261f7a5dd91"
  },
  "recipes/yaki-tomato/index.html": {
-  "date": "2026-11-16",
-  "hash": "0fe6e9580373e17369c80aded83e088ea5f3dc74"
+  "date": "2026-12-15",
+  "hash": "d12743ae93c9388ef721ee0a52cca5c7f656cdeb"
  },
  "recipes/yakinasu/index.html": {
-  "date": "2026-11-16",
-  "hash": "24ba19e8b4900791ae60c79a2d0194ce2134b9d6"
+  "date": "2026-12-15",
+  "hash": "712ef62779786966202c2d3f3078f0fe460895db"
  },
  "recipes/yam-khai-dao/index.html": {
-  "date": "2026-11-16",
-  "hash": "7e92b9217413dc48305a8ec585e3eaecd2dc7440"
+  "date": "2026-12-15",
+  "hash": "67c8769fd9862a4c91ed025ee91ebe446c99d2a1"
  },
  "recipes/yodare-dori/index.html": {
-  "date": "2026-11-16",
-  "hash": "6c3529f1c260fa08d3e3207b32c7a59c94fd9ed2"
+  "date": "2026-12-15",
+  "hash": "07569d3132c6907f21a4c257b946248c492b730d"
  },
  "recipes/yum-woonsen/index.html": {
-  "date": "2026-11-16",
-  "hash": "97bd8e3f83c0afea3e97c6b73f636812309f3215"
+  "date": "2026-12-15",
+  "hash": "72af3bd083dbefa8594b9a61769c83ae9dce6bc1"
  },
  "recipes/zasai-tofu/index.html": {
-  "date": "2026-11-16",
-  "hash": "145e567d7468cfba0cecf0904cab0958e539329c"
+  "date": "2026-12-15",
+  "hash": "cba59c997af7ecbd6ca23f5a1d20969fb496c2ab"
  },
  "recipes/zucchini-cheese/index.html": {
-  "date": "2026-11-16",
-  "hash": "3830ef87c3de80a651bf5245b7cac69d1fd7013c"
+  "date": "2026-12-15",
+  "hash": "50ddca621de267b442d750a24b358f07d485937c"
  },
  "recipes/zucchini-namul/index.html": {
-  "date": "2026-11-16",
-  "hash": "1ee4c191841be21a382378a28bef40539879d995"
+  "date": "2026-12-15",
+  "hash": "1cc2611c094d722563b57ff6b1fbdd97d9a68f5d"
  },
  "robots.txt": {
   "date": "2026-10-19",
   "hash": "c9e6f65db48ea8f1b681d1225c34b7c22486c74f"
  },
  "sitemap.xml": {
-  "date": "2026-11-16",
-  "hash": "a138f1a0323e556dea7c89b465116294a88ed398"
- },
- "week/index.html": {
-  "date": "2026-11-16",
-  "hash": "5c7495ba4f5ca387837babb02dd2138099969699"
+  "date": "2026-12-15",
+  "hash": "765790d5726426891f075f37fac172601097497e"
  }
 }
