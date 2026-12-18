@@ -6,3 +6,4 @@ images/raw/
 !.claude/commands/
 __pycache__/
 .cf-web-analytics-token
+dist/
