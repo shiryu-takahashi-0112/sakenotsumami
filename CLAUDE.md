@@ -3,7 +3,7 @@
 お酒の種類から合うつまみを探せるレシピアプリ。
 オサケノミタイ（`~/dev/osakenomitai`）の姉妹アプリで、色・書体・フッターの作りをそろえている。
 
-- 本番：https://osakenomitai.com/sakenotsumami/ （2026-09-29にドメインへ移転。`main` にpushすると GitHub Actions が Cloudflare に公開する。仕組みはオサケノミタイの `site/` と `.github/workflows/deploy-site.yml`）
+- 本番：https://osakenomitai.com/sakenotsumami/ （2026-09-29にドメインへ移転。`main` にpushすると GitHub Actions が Cloudflare に公開する。仕組みはこのリポジトリの `site/` と `.github/workflows/deploy-site.yml`。オサケノミタイの地図を止めた2026-12-18から、このリポジトリだけで公開する）
 - 旧URL（shiryu-takahashi-0112.github.io/sakenotsumami/）も GitHub Pages で残っているが、開くと新しいURLへ移る。
 - 個人サイトのProjectに掲載している。内容・URL・ステータスが変わったら、個人サイトも直す。
 
