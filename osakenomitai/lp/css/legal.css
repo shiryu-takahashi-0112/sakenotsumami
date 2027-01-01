@@ -1,0 +1,25 @@
+:root{--main:#F2C600; --ink:#121212; --white:#FFFFFF; --g1:#F4F4F2; --g2:#E3E3DF; --muted:#62625E; --danger:#C62B1B; --read:'Zen Kaku Gothic New',sans-serif;}
+*{box-sizing:border-box;}
+@media (scripting:enabled) and (hover:hover) and (pointer:fine){*{scrollbar-width:none}*::-webkit-scrollbar{display:none}}
+body{margin:0;background:var(--white);color:var(--ink);font-family:var(--read);font-size:16px;line-height:1.9;}
+.page{max-width:720px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top,0px)) 16px 64px;}
+.back{display:inline-block;font-size:14px;font-weight:700;color:var(--ink);text-decoration:none;margin-bottom:20px;}
+h1{font-size:24px;font-weight:700;line-height:1.5;margin:0 0 6px;}
+.date{font-size:12px;color:var(--muted);margin:0 0 24px;}
+h2{font-size:18px;font-weight:700;margin:32px 0 10px;display:flex;align-items:center;gap:8px;}
+h2:before{content:'';width:4px;height:16px;border-radius:4px;background:var(--main);}
+p{margin:0 0 10px;}
+ul,ol{margin:0 0 10px;padding-left:24px;}
+.scroll{overflow-x:auto;border:1px solid var(--g2);border-radius:12px;margin:0 0 12px;}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;min-width:520px;}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--g2);}
+th{background:var(--g1);font-size:12px;color:var(--muted);}
+tr:last-child td{border-bottom:none;}
+a{color:inherit;text-decoration-color:var(--main);text-decoration-thickness:2px;text-underline-offset:4px;}
+.draft{background:var(--g1);border-radius:12px;padding:12px 16px;margin:0 0 16px;font-size:14px;}
+/* 項目と中身を縦に並べる（特定商取引法に基づく表記） */
+.facts{margin:0;}
+.facts > div{padding:16px 0;border-bottom:1px solid var(--g2);}
+.facts dt{font-size:12px;font-weight:700;color:var(--muted);}
+.facts dd{margin:2px 0 0;}
+.facts .wait{display:inline-block;background:var(--g1);color:var(--muted);border-radius:8px;padding:2px 10px;font-size:14px;font-weight:700;}
